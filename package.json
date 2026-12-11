@@ -14,7 +14,7 @@
     "*.{js,jsx,ts,tsx,json,css,md}": "prettier --write"
   },
   "devDependencies": {
-    "@typescript-eslint/parser": "^8.40.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "concurrently": "^9.1.2",
     "eslint": "^8",
     "eslint-plugin-import": "^2.29.1",
